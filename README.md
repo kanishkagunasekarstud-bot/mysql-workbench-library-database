@@ -126,17 +126,14 @@ The EER (Enhanced Entity Relationship) diagram represents the database structure
 
 ## Screenshots
 
-### 1. MySQL Workbench Database Connection
-
-![Database Connection](screenshots/connection.png)
+### 1. MySQL Workbench Connection
+![Connection](./screenshots/connection.png)
 
 ### 2. SQL JOIN Query and Results
+![JOIN Query](./screenshots/join.png)
 
-![SQL JOIN Results](screenshots/join.png)
-
-### 3. Library Management System EER Diagram
-
-![EER Diagram](screenshots/EER.png)
+### 3. EER Diagram
+![EER Diagram](./screenshots/EER.png)
 
 ## Project Files
 
